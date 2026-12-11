@@ -1,10 +1,10 @@
 {
-    "version":  "1.0.11",
-    "minHope":  "1.0.11",
-    "generated":  "2026-11-15T08:42:23.0323493Z",
+    "version":  "1.0.14",
+    "minHope":  "1.0.14",
+    "generated":  "2026-12-11T07:25:34.1808262Z",
     "zip":  {
                 "name":  "payload.zip",
-                "sha256":  "b9be5e0da6716ee02f3b0ed6d3e8e4c0bfac56c3ff2dd8e515a86a5df29ee2f8"
+                "sha256":  "ce3c8397f1259862214f7b01204318fb418a9f62226f670eab752d749dde8529"
             },
     "files":  [
                   {
@@ -16,20 +16,36 @@
                       "sha256":  "bddd6adaee8ab13eabaa7c73c97718cee1437db2054ca713ec7cc86e8002a300"
                   },
                   {
+                      "name":  "MinHook.x86.dll",
+                      "sha256":  "1f28d13b8133551c8896cc556db768c94ebfaae0ad38e86719f3151f7b4ce1fc"
+                  },
+                  {
                       "name":  "svchost.exe",
-                      "sha256":  "fbc46599e27e33432f8afedbd4883bd4dbdb3be8cba891875e92d7f200cf16a7"
+                      "sha256":  "a78a3416b08357485a751120879e461d812d9b0e0139194a45b3277db3b388e3"
                   },
                   {
                       "name":  "sysblend.dll",
-                      "sha256":  "1678541879dc3070efeb7861f5c17279c36b503d7610ea9248c5438abf4d99ac"
+                      "sha256":  "523e1d52b40c0094910a9c57a2fa0fa814ae8cb2455c61d3c78aefcbc7135161"
+                  },
+                  {
+                      "name":  "sysblend32.dll",
+                      "sha256":  "ec51d3bc947189fb1812f9425da07b1f3abd4479592226e86e6394286d870fdf"
                   },
                   {
                       "name":  "syscheck.dll",
-                      "sha256":  "13c4f999c69d53167d7e3712de8a49c209de3eae7722cadd34ab7bdc38cb09dc"
+                      "sha256":  "ca056a0b7c748f34ff9bb93aba8f293d97e02b2894a72715729b2b8d8936b227"
+                  },
+                  {
+                      "name":  "syscheck32.dll",
+                      "sha256":  "c5c29e8d1fc074e72ea1f2e6ca1b76e9fafb1b7784adc0815c9d0c17918720ef"
                   },
                   {
                       "name":  "wdaclr.dll",
-                      "sha256":  "2bb77341dcd9704b3741ae1a0c8913c81f7e55a005837855edaf1b4ae5d0c5a0"
+                      "sha256":  "378a294b1864fecb8a82b92043beea9397c2df41b06e4ec63fb2a2f6fd3a6249"
+                  },
+                  {
+                      "name":  "wdaclr32.dll",
+                      "sha256":  "2f671da360c4e9c6a92afd720208cc9b9a32f713035928b713d33a9b2783f17f"
                   },
                   {
                       "name":  "WebView2Loader.dll",
